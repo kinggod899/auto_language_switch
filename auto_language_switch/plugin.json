@@ -1,0 +1,23 @@
+{
+  "id": "auto_language_switch",
+  "name": "自动简繁切换",
+  "summary": "含降低游戏画质全部功能，扩展繁简语言自动切换、双语录像店传送及一条龙本体繁体登录与大世界识别运行时补丁。请置顶第一位，勿与降低游戏画质同装。",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "author": {
+    "name": "kinggod899",
+    "url": "https://github.com/kinggod899"
+  },
+  "homepage": "https://github.com/kinggod899/auto_language_switch",
+  "cover": "cover.png",
+  "risk": [
+    "automation",
+    "ocr",
+    "filesystem"
+  ],
+  "compatibility": {
+    "minAppVersion": "2.0.0",
+    "minCoreApiVersion": 1,
+    "python": ">=3.11"
+  }
+}
